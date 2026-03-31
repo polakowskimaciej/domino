@@ -11,5 +11,6 @@ config_version=5
 [application]
 
 config/name="domino"
+run/main_scene="uid://d0h6e440s5kbm"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
